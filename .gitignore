@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+*.log
+gg
+gg.exe
+.grft/
+.graftcode/
+.env
+.env.local

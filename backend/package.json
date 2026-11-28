@@ -1,0 +1,10 @@
+{
+  "name": "vehicle-price-valuator-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend service for Vehicle Price Valuator exposed via Graftcode",
+  "main": "index.js",
+  "scripts": {
+    "graft:gen": "gg --runtime nodejs --modules . --graftOnly",
+    "start": "gg --runtime nodejs --modules . --port 8080 --corsAllowedOrigins=*"
+  }
+}
